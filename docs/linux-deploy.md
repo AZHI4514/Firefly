@@ -23,3 +23,5 @@ git push origin master
 ```
 
 在 Actions → Deploy Firefly to Linux 检查日志。参数补齐后可选择 master 手动运行。服务器只接收 dist 里的静态文件。
+
+首次部署验证（2026-12-19）：手动运行 50494317439 成功。核对部署时，在 Actions 中选择事件为 push 的运行，确认服务器 current 链接指向 releases/运行号-尝试号。
