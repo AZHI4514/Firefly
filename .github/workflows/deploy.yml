@@ -26,11 +26,11 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - name: Build static blog
         env:
-          SITE_URL: ${{ vars.SITE_URL || 'https://azhisblog.bbroot.com' }}
+          SITE_URL: ${{ 'https://azhi4514.duckdns.org' }}
         run: |
           set -euo pipefail
           [[ "$SITE_URL" =~ ^https?://[a-zA-Z0-9.-]+(:[0-9]+)?/?$ ]] || { echo 'Configure SITE_URL in Actions variables'; exit 1; }
-          sed -i "s|site_url: \"https://azhisblog.bbroot.com\"|site_url: \"${SITE_URL%/}\"|" src/config/siteConfig.ts
+          sed -i "s|site_url: \"https://azhi4514.duckdns.org\"|site_url: \"${SITE_URL%/}\"|" src/config/siteConfig.ts
           grep -Fq "site_url: \"${SITE_URL%/}\"" src/config/siteConfig.ts
           pnpm build
           test -s dist/index.html
