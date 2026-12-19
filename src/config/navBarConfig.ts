@@ -69,7 +69,12 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 			LinkPresets.Booknav,
 
 			// 哔哩哔哩追番
-			LinkPresets.Bilibili,
+			{
+				name: "哔哩哔哩空间",
+				url: "https://space.bilibili.com/1744532042",
+				external: true,
+				icon: "fa7-brands:bilibili",
+			},
 
 			// 番组计划
 			LinkPresets.Bangumi,
@@ -105,7 +110,7 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 		children: [
 			{
 				name: "GitHub",
-				url: "https://github.com/CuteLeaf/Firefly",
+				url: "https://github.com/AZHI4514",
 				external: true,
 				icon: "fa7-brands:github",
 			},

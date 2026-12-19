@@ -22,7 +22,9 @@ if (!siteConfig.pages.projects) {
 const title = i18n(I18nKey.projects);
 const description = i18n(I18nKey.projectsDescription);
 
-const projects = await getSortedProjects();
+const projects = (await getSortedProjects()).slice().sort(
+	(a, b) => Number(b.data.status === "developing") - Number(a.data.status === "developing"),
+);
 const projectMeta = projects.map((p) => ({
 	id: removeFileExtension(p.id),
 	title: p.data.title,
