@@ -48,7 +48,7 @@ export const siteConfig: SiteConfig = {
 	subtitle: "学习笔记、灵感idea!!!",
 
 	// 站点 URL
-	site_url: "http://127.0.0.1:4321",
+	site_url: "https://azhisblog.bbroot.com",
 
 	// 站点描述
 	description: "AZHI 的学习笔记，记录解题过程、踩过的坑和突然冒出来的想法。",
