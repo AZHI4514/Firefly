@@ -1,6 +1,6 @@
 ---
 title: '网络知识链：从“家宽”到 CGNAT'
-published: 2026-12-20
+published: 2026-12-20T15:32:10+08:00
 description: '把家宽、动态 IP、CIDR、NAT、CGNAT 串成一条链：运营商怎么让成百上千户共用一个公网出口，以及被放在 CGNAT 后面意味着什么。'
 tags: ['IPv4', 'CGNAT', 'NAT', '家庭宽带']
 category: '网络'

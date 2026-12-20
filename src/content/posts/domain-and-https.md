@@ -1,6 +1,6 @@
 ---
 title: '手机第一次打开博客，怎么去了别人的网站？'
-published: 2026-12-19
+published: 2026-12-19T23:38:07+08:00
 description: '从一次没能复现的陌生跳转说起，记录我给 Firefly 换免费子域名、申请 HTTPS 证书和重新上线的过程。'
 tags: ['DNS', 'HTTPS', 'Nginx', 'DuckDNS']
 category: '建站笔记'
