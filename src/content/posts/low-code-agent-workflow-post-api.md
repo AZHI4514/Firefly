@@ -15,6 +15,4 @@ draft: false
 
 有趣的是，Dify 的工作流可以和 API 密钥进行绑定，工作流和密钥是一对一的关系，而密钥和工作流可以多对一。这个工作流也可以本地部署，通过 `POST` 请求来启动工作流。
 
-应该用的是和访问大语言模型 API 类似的常见结构：URL、请求 `Authorization: Bearer` 身份认证部分…ode 有 `streaming`（流式）和 `blocking`（阻断式），分别代表基于 `SSE` 的边执行边返回和一次性返回工作流执行完的结果。
-
-后面的案例就跳过了。
+应该用的是和访问大语言模型 API 类似的常见结构：URL、请求 `Authorization: Bearer` 身份认证部分放 `api_key`、`Content-Type` 设置请求体的格式、请求体中的 `response_mode` 有 `streaming`（流式）和 `blocking`（阻断式），分别代表基于 `SSE` 的边执行边返回和一次性返回工作流执行完的结果。后面的案例就跳过了。
